@@ -1,0 +1,21 @@
+import React from "react";
+import { Fab } from "@mui/material";
+import AddIcon from "@mui/icons-material/Add";
+
+function AddButton({ onClick }) {
+  return (
+    <Fab
+      color="primary"
+      onClick={onClick}
+      style={{
+        position: "fixed",
+        bottom: 20,
+        right: 20
+      }}
+    >
+      <AddIcon />
+    </Fab>
+  );
+}
+
+export default AddButton;
