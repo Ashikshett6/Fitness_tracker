@@ -38,9 +38,11 @@ npm run build
 
 ## Deploy to GitHub Pages
 
-Pushes to `main` deploy automatically via GitHub Actions (`.github/workflows/deploy.yml`).
+Pushes to `main` build the app and publish to the `gh-pages` branch automatically.
 
-After the first successful workflow run, enable **Pages** in the repo: **Settings → Pages → Source: GitHub Actions**.
+**One-time setup:** [Repo Settings → Pages](https://github.com/Ashikshett6/Fitness_tracker/settings/pages) → **Deploy from a branch** → Branch: `gh-pages` → Folder: `/ (root)` → Save.
+
+Live site: **https://Ashikshett6.github.io/Fitness_tracker/**
 
 ## Tech stack
 
